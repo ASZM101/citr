@@ -6,7 +6,7 @@
     - [ ] 3 major themes
     - [ ] 8 quotations that support your choices
 - [ ] 6-8 artifacts
-    - [ ] Artifacts can be drawn, printed, created from household/classroom materials, or digital images.
+    - [ ] Artifacts can be drawn, printed, created from household/classroom materials, or digital images (do not need to cite, do not need to be Public Domain or Creative Commons).
     - [ ] Add artifact labels explaining the following list. Each label should be 3-5 sentences and include textual evidence or references from the novel.
         - [ ] What the object represents
         - [ ] Why it is important
@@ -15,7 +15,6 @@
     - [ ] A. What artifacts best represents Holden?
     - [ ] B. What is the most important theem in the novel?
     - [ ] C. How do Holden's struggles relate to real teenagers today?
-- [ ] Cite all sources
 
 ## Final Checks
 

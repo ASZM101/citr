@@ -1,8 +1,8 @@
 # The Holden Caulfield Museum
 
-*By Adriana Zambrano*
+**By Adriana Zambrano**
 
-Museum Exhibit on Holden Caulfield from The Catcher in the Rye
+Museum Exhibit on Holden Caulfield from J. D. Salinger's *The Catcher in the Rye*
 
 ## Sources
 
