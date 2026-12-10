@@ -1,0 +1,21 @@
+# Checklist
+
+- [ ] 6-8 artifacts
+    - [ ] Artifacts can be drawn, printed, created from household/classroom materials, or digital images.
+    - [ ] Add artifact labels explaining the following list. Each label should be 3-5 sentences and include textual evidence or references from the novel.
+        - [ ] What the object represents
+        - [ ] Why it is important
+        - [ ] What it reveals about Holden
+- [ ] Reflection questions
+    - [ ] A. What artifacts best represents Holden?
+    - [ ] B. What is the most important theem in the novel?
+    - [ ] C. How do Holden's struggles relate to real teenagers today?
+
+## Final Checks
+
+- [ ] Accuracy of literary analysis (30 points)
+- [ ] Creativity and effort (30 points)
+- [ ] Use of text evidence (20 points)
+- [ ] Organization (20 points)
+- [ ] Answer to reflection questions (90 points total, 30 points each)
+- [ ] Follows conventions of English (10 points)
