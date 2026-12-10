@@ -1,5 +1,9 @@
 /*** TAGS ***/
 
-a, b, body, button, h1, h2, h3, h4, i, input, p, select, textarea {
-    font-family: 'Poppins', 'Helvetica Neue', Helvetica, Arial, sans-serif;
+a, b, body, button, i, input, p, select, textarea {
+    font-family: 'Inter', 'system-ui', sans-serif;
+}
+
+h1, h2, h3, h4, h5, h6 {
+    font-family: 'Lora', 'Georgia', 'Times New Roman', serif;
 }
