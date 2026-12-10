@@ -1,5 +1,10 @@
 # Checklist
 
+- [ ] Project plan
+    - [ ] 5 important events in Holden's journey
+    - [ ] 3 significant relationships
+    - [ ] 3 major themes
+    - [ ] 8 quotations that support your choices
 - [ ] 6-8 artifacts
     - [ ] Artifacts can be drawn, printed, created from household/classroom materials, or digital images.
     - [ ] Add artifact labels explaining the following list. Each label should be 3-5 sentences and include textual evidence or references from the novel.
