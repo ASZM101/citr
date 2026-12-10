@@ -15,6 +15,7 @@
     - [ ] A. What artifacts best represents Holden?
     - [ ] B. What is the most important theem in the novel?
     - [ ] C. How do Holden's struggles relate to real teenagers today?
+- [ ] Cite all sources
 
 ## Final Checks
 
