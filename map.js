@@ -5,9 +5,7 @@ var  bounds = [[0,0], [1000,1000]];
 const map = L.map('map', {
     crs: L.CRS.Simple, // REMINDER: CRS.Simple coordinates are in [y,x] format (L.latLng is opposite order from typical coordinates)
     minZoom: 0,
-    maxZoom: 1.5,
-    maxBounds: bounds, // Prevents user from navigating outside map
-    maxBoundsViscosity: 1.0 // Re-enforces maxBounds
+    maxZoom: 1.5
 });
 map.fitBounds(bounds);
 
@@ -21,8 +19,8 @@ const markers = {
             popupAnchor: [0, -100]
         }),
         title: 'Red Hunting Hat',
-        hook: 'Like local vendors?',
-        description: 'Find local small businesses and learn how to start your own',
+        hook: "“This is a people shooting hat,” I said. “I shoot people in this hat” (chapter 3).",
+        description: "Bought in New York for a dollar after losing the fencing foils, this red hunting hat represents Holden's search for identity and a protective shield against people he views as phony. It matters because Holden shifts how and when he wears it depending on how exposed or self-conscious he feels. Giving the hat to Phoebe at the end shows he is willing to let go of his own defense to protect her in the rain.",
         marker: null
     },
     mitt: {
@@ -107,7 +105,6 @@ Object.keys(markers).forEach(mName => {
                 <h3>${m.title}</h3>
                 <i>${m.hook}</i>
                 <p class="center">${m.description}</p>
-                <a href="${mName}.html" target="_blank"><button>View Resources</button></a>
             </div>
         `);
     }
