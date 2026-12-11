@@ -243,7 +243,7 @@ div.li img.inline.line-start {
     width: 30px !important;
 }
 
-iframe.sitemap {
+iframe.map {
     height: 500px;
     margin: 0px auto;
 }
@@ -340,7 +340,7 @@ small img.inline, button.inline img {
 }
 
 .leaflet-container {
-    background-color: var(--parchment) !important;
+    background-color: var(--parchmentDark) !important;
 }
 
 .leaflet-marker-icon {

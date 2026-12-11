@@ -13,111 +13,122 @@ map.fitBounds(bounds);
 
 // Information for each map marker
 const markers = {
-    businesses: {
+    hat: {
         location: [700, 300],
         icon: L.icon({
-            iconUrl: 'assets/img/businesses.png',
+            iconUrl: 'assets/img/hat.png',
             iconAnchor: [100, 100],
             popupAnchor: [0, -100]
         }),
-        title: 'Small Businesses',
+        title: 'Red Hunting Hat',
         hook: 'Like local vendors?',
         description: 'Find local small businesses and learn how to start your own',
-        market: null
+        marker: null
     },
-    cultural: {
+    mitt: {
         location: [700, 500],
         icon: L.icon({
-            iconUrl: 'assets/img/cultural.png',
+            iconUrl: 'assets/img/mitt.png',
             iconAnchor: [100, 100],
             popupAnchor: [0, -100]
         }),
-        title: 'Cultural',
+        title: "Allie's Baseball Mitt",
         hook: 'Looking for culture?',
         description: 'Explore ethnic markets, worship places, and more',
         marker: null
     },
-    education: {
+    record: {
         location: [700, 700],
         icon: L.icon({
-            iconUrl: 'assets/img/education.png',
+            iconUrl: 'assets/img/record.png',
             iconAnchor: [100, 100],
             popupAnchor: [0, -100]
         }),
-        title: 'Education',
+        title: 'Shattered Record',
         hook: 'Want to learn?',
         description: 'Find educational resources for both students and adults',
         marker: null
     },
-    immigration: {
+    swords: {
         location: [500, 300],
         icon: L.icon({
-            iconUrl: 'assets/img/immigration.png',
+            iconUrl: 'assets/img/swords.png',
             iconAnchor: [100, 100],
             popupAnchor: [0, -100]
         }),
-        title: 'Immigration',
+        title: 'Pencey Prep Fencing Gear',
         hook: 'Immigrated to the US?',
         description: 'Find resources to help you settle into the community',
         marker: null
     },
-    info: {
+    suitcase: {
         location: [500, 500],
         icon: L.icon({
-            iconUrl: 'assets/img/info.png',
+            iconUrl: 'assets/img/suitcase.png',
             iconAnchor: [100, 100],
             popupAnchor: [0, -50]
         }),
-        title: 'Katy Aid',
+        title: 'Gladstones',
         hook: 'Welcome to Katy!',
         description: 'Learn more about the resources in Katy by moving around the map',
         marker: null
     },
-    medical: {
+    duck: {
         location: [500, 700],
         icon: L.icon({
-            iconUrl: 'assets/img/medical.png',
+            iconUrl: 'assets/img/duck.png',
             iconAnchor: [100, 100],
             popupAnchor: [0, -100]
         }),
-        title: 'Medical',
+        title: 'Central Park Lagoon Ducks',
         hook: 'Looking for medical assistance?',
         description: 'Find resources for chronic disease support and addiction recovery',
         marker: null
     },
-    recreational: {
-        location: [300, 300],
-        icon: L.icon({
-            iconUrl: 'assets/img/recreational.png',
-            iconAnchor: [100, 100],
-            popupAnchor: [0, -100]
-        }),
-        title: 'Recreational',
-        hook: 'Looking for some fun?',
-        description: 'Explore some of the parks and shopping centers to visit'
-    },
-    residences: {
+    horse: {
         location: [300, 500],
         icon: L.icon({
-            iconUrl: 'assets/img/residences.png',
+            iconUrl: 'assets/img/horse.png',
             iconAnchor: [100, 100],
             popupAnchor: [0, -100]
         }),
-        title: 'Residences',
-        hook: 'Looking for a place to live?',
-        description: 'Check out some of the apartment complexes and neighborhoods in the area'
-    },
-    volunteer: {
-        location: [300, 700],
-        icon: L.icon({
-            iconUrl: 'assets/img/volunteer.png',
-            iconAnchor: [100, 100],
-            popupAnchor: [0, -100]
-        }),
-        title: 'Volunteer',
-        hook: 'Want to help others?',
-        description: 'Explore a variety of places where you can volunteer'
+        title: 'Central Park Lagoon Ducks',
+        hook: 'Looking for some fun?',
+        description: 'Explore some of the parks and shopping centers to visit'
     }
+    // horse: {
+    //     location: [300, 500],
+    //     icon: L.icon({
+    //         iconUrl: 'assets/img/horse.png',
+    //         iconAnchor: [100, 100],
+    //         popupAnchor: [0, -100]
+    //     }),
+    //     title: 'Central Park Lagoon Ducks',
+    //     hook: 'Looking for some fun?',
+    //     description: 'Explore some of the parks and shopping centers to visit'
+    // }
+    // residences: {
+    //     location: [300, 500],
+    //     icon: L.icon({
+    //         iconUrl: 'assets/img/residences.png',
+    //         iconAnchor: [100, 100],
+    //         popupAnchor: [0, -100]
+    //     }),
+    //     title: 'Residences',
+    //     hook: 'Looking for a place to live?',
+    //     description: 'Check out some of the apartment complexes and neighborhoods in the area'
+    // },
+    // volunteer: {
+    //     location: [300, 700],
+    //     icon: L.icon({
+    //         iconUrl: 'assets/img/volunteer.png',
+    //         iconAnchor: [100, 100],
+    //         popupAnchor: [0, -100]
+    //     }),
+    //     title: 'Volunteer',
+    //     hook: 'Want to help others?',
+    //     description: 'Explore a variety of places where you can volunteer'
+    // }
 };
 
 Object.keys(markers).forEach(mName => {

@@ -59,3 +59,10 @@ I reutilized some code from my previous personal projects to create this website
 ## Image Credits
 
 - [Book cover image (used as favicon)](https://www.hachettebookgroup.com/titles/j-d-salinger/the-catcher-in-the-rye/9780316769174/)
+- [Red hunting hat](https://individualdistortion.bandcamp.com/track/i-cant-believe-you-wasted-your-money-for-this-shit)
+- [Allie's baseball mitt](https://stock.adobe.com/search?k=baseball+glove+clipart)
+- [Shattered record](https://www.freevector.com/broken-record)
+- [Pencey Prep fencing gear](https://vectorportal.com/vector/fencing-blades/35275)
+- [Gladstones (suitcase)](https://www.magnific.com/free-photos-vectors/suitcase-clipart)
+- [Central Park lagoon](https://www.istockphoto.com/illustrations/clip-art-of-a-yellow-duck)
+- [Carousel](https://www.etsy.com/listing/1869374267/carousel-horse-png-clipart-12x)
