@@ -67,8 +67,8 @@ const markers = {
             popupAnchor: [0, -50]
         }),
         title: 'Gladstones',
-        hook: 'Welcome to Katy!',
-        description: 'Learn more about the resources in Katy by moving around the map',
+        hook: "“All of a sudden, I decided what I'd really do, I'd get the hell out of Pencey—right that same night and all... I packed these two Gladstones I have” (chapter 7).",
+        description: "Packed quickly when Holden decides to leave Pencey early, his suitcase represents his urge to escape rather than confront problems. It matters because he hauls his bags from Pencey to Penn Station, the Edmont Hotel, and Grand Central without a real plan for what comes next. It reveals Holden's rootlessness and how heavy his emotional burden feels as he tries to start over on his own.",
         marker: null
     },
     duck: {
