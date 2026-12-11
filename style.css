@@ -3,9 +3,9 @@
 :root {
     --parchment: #F6F3EB;
     --parchmentDark: #EAE4D3;
-    --slateDeep: #1E2229;
+    --slateDeep: #001c4c;
     --brass: #B8860B;
-    --brassLight: #D4AF37;
+    --brassLight: #f1e0a9;
     --crimson: #A8201A;
     --crimsonDark: #821712;
 }
@@ -22,9 +22,13 @@ a, b, body, button, i, input, p, select, textarea {
     font-family: 'Inter', 'system-ui', sans-serif;
 }
 
+a, b, i {
+    color: var(--crimson);
+}
+
 body {
     line-height: 1.75;
-    background-color: var(--parchment);
+    background-color: var(--brassLight);
 }
 
 button {
@@ -74,6 +78,7 @@ h3 {
 
 h1, h2, h3, h4, h5, h6 {
     font-family: 'Lora', 'Georgia', 'Times New Roman', serif;
+    color: var(--crimson);
 }
 
 h4, p, b, i, input, textarea, select, label, button {
@@ -423,6 +428,14 @@ small img.inline, button.inline img {
     gap: 30px;
 }
 
+div.title {
+    display: flex;
+    flex-direction: row;
+    justify-content: center;
+    align-items: center;
+    gap: 100px;
+}
+
 /*** IDS ***/
 
 #map {
@@ -452,8 +465,12 @@ small img.inline, button.inline img {
 
 /*** MEDIA QUERIES ***/
 
-@media screen and (max-width: 865px) {
+@media screen and (max-width: 705px) {
     main {
         width: calc(100vw - 64px);
+    }
+    div.title {
+        flex-direction: column;
+        gap: 0px;
     }
 }

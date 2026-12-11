@@ -10,13 +10,13 @@ Think of the [Exhibit Hall](https://aszm101.github.io/citr) like a museum map, w
 
 **If you're on a computer:**
 
-- Click on any light brown area of your screen and drag your mouse to move around
+- Click on any light gray area of your screen and drag your mouse to move around
 
 - Use the `+` and `-` signs located at the top left of your screen to zoom in and out, respectively
 
 **If you're on a mobile device:**
 
-- Tap and hold any light brown area of your screen to move around by dragging one finger
+- Tap and hold any light gray area of your screen to move around by dragging one finger
 
 - Using two fingers, slide your finger away from or toward each other to zoom in and out, respectively
 
