@@ -61,7 +61,7 @@ details > *:not(summary, div) {
 
 h1 {
     font-size: 32px;
-    padding-top: 60px;
+    /* padding-top: 60px; */
 }
 
 h2 {
@@ -262,6 +262,14 @@ div.li img.inline.line-start {
 iframe.map {
     height: 500px;
     margin: 50px auto;
+}
+
+img.book-cover {
+    max-height: 400px;
+    max-width: calc(100% - 10px) !important;
+    display: block;
+    margin: 20px auto;
+    box-shadow: 4px 6px 3px 2px rgba(0, 0, 0, 0.2);
 }
 
 img.inline {
