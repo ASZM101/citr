@@ -55,8 +55,8 @@ const markers = {
             popupAnchor: [0, -100]
         }),
         title: 'Pencey Prep Fencing Gear',
-        hook: 'Immigrated to the US?',
-        description: 'Find resources to help you settle into the community',
+        hook: "“I left all the foils and equipment and stuff on the goddam subway... The whole team ostracized me the whole way back on the train” (chapter 1).",
+        description: "Leaving the fencing team's equipment on the subway represents Holden's detachment from school responsibilities and social expectations. It is important because the team ostracizes him on the ride back, reinforcing his position on the outside of group life. This artifact reveals how Holden repeatedly undermines his own standing before he has to face deeper failure or rejection.",
         marker: null
     },
     suitcase: {
