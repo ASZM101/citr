@@ -20,7 +20,7 @@ Think of the [Exhibit Hall](https://aszm101.github.io/citr) like a museum map, w
 
 - Using two fingers, slide your finger away from or toward each other to zoom in and out, respectively
 
-When you find an exhibit that you want to explore, simply click on its icon to open the popup with more details. If you ever want to return to the home page, you can always click the `Exhibit Hall` button at the top left corner of your screen.
+When you find an exhibit that you want to explore, simply click on its icon to open the popup with more details.
 
 ## Behind the Website
 
