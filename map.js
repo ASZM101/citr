@@ -90,9 +90,9 @@ const markers = {
             iconAnchor: [100, 100],
             popupAnchor: [0, -100]
         }),
-        title: 'Central Park Lagoon Ducks',
-        hook: 'Looking for some fun?',
-        description: 'Explore some of the parks and shopping centers to visit'
+        title: 'Carousel Horse',
+        hook: "“The thing with kids is, if they want to grab the gold ring, you have to let them do it, and not say anything. If they fall off they fall off, but it's bad if you say anything to them” (chapter 25).",
+        description: "The carousel represents the cycle of childhood, play, and moving forward without trying to freeze time in a glass case. It matters because watching Phoebe ride in the rain marks a turning point where Holden stops running and lets her take risks. It reveals Holden's beginning acceptance that growing up cannot be stopped."
     }
 };
 
