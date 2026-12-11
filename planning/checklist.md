@@ -11,10 +11,12 @@
         - [ ] What the object represents
         - [ ] Why it is important
         - [ ] What it reveals about Holden
-- [ ] Reflection questions
+- [ ] Reflection questions (possibly on paper)
     - [ ] A. What artifacts best represents Holden?
     - [ ] B. What is the most important theem in the novel?
     - [ ] C. How do Holden's struggles relate to real teenagers today?
+- [ ] Page numbers
+- [ ] Email link to [S9300635@katyisd.org](mailto:S9300635@katyisd.org)
 
 ## Final Checks
 
