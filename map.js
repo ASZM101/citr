@@ -14,7 +14,7 @@ map.fitBounds(bounds);
 // Information for each map marker
 const markers = {
     hat: {
-        location: [700, 300],
+        location: [700, 200],
         icon: L.icon({
             iconUrl: 'assets/img/hat.png',
             iconAnchor: [100, 100],
@@ -26,7 +26,7 @@ const markers = {
         marker: null
     },
     mitt: {
-        location: [700, 500],
+        location: [800, 500],
         icon: L.icon({
             iconUrl: 'assets/img/mitt.png',
             iconAnchor: [100, 100],
@@ -38,7 +38,7 @@ const markers = {
         marker: null
     },
     record: {
-        location: [700, 700],
+        location: [700, 800],
         icon: L.icon({
             iconUrl: 'assets/img/record.png',
             iconAnchor: [100, 100],
@@ -50,7 +50,7 @@ const markers = {
         marker: null
     },
     swords: {
-        location: [500, 300],
+        location: [400, 100],
         icon: L.icon({
             iconUrl: 'assets/img/swords.png',
             iconAnchor: [100, 100],
@@ -74,7 +74,7 @@ const markers = {
         marker: null
     },
     duck: {
-        location: [500, 700],
+        location: [400, 900],
         icon: L.icon({
             iconUrl: 'assets/img/duck.png',
             iconAnchor: [100, 100],
@@ -86,7 +86,7 @@ const markers = {
         marker: null
     },
     horse: {
-        location: [300, 500],
+        location: [200, 500],
         icon: L.icon({
             iconUrl: 'assets/img/horse.png',
             iconAnchor: [100, 100],
