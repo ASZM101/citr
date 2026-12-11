@@ -43,8 +43,8 @@ const markers = {
             popupAnchor: [0, -100]
         }),
         title: 'Shattered Record',
-        hook: 'Want to learn?',
-        description: 'Find educational resources for both students and adults',
+        hook: "“I dropped old Phoebe's record. It broke—into about fifty pieces. It was in a big envelope and all, but it broke anyway” (chapter 20).",
+        description: "This children's record represents Holden's desire to bring genuine happiness to Phoebe and hold onto innocent moments. Its importance becomes clear when Holden drops it on the sidewalk and it breaks into pieces, yet Phoebe still saves the fragments. It reveals that even when Holden's plans fail, real affection between him and Phoebe endures.",
         marker: null
     },
     swords: {
@@ -99,24 +99,13 @@ const markers = {
 Object.keys(markers).forEach(mName => {
     const m = markers[mName];
     m.marker = L.marker(m.location, {icon: m.icon}).addTo(map);
-    if (mName != "info") {
-        m.marker.bindPopup(`
-            <div class="popup">
-                <h3>${m.title}</h3>
-                <i>${m.hook}</i>
-                <p class="center">${m.description}</p>
-            </div>
-        `);
-    }
-    else {
-        m.marker.bindPopup(`
-            <div class="popup">
-                <h3>${m.title}</h3>
-                <i>${m.hook}</i>
-                <p class="center">${m.description}</p>
-            </div>
-        `); // <a href="index.html" target="_blank"><button>Return to Home</button></a>
-    }
+    m.marker.bindPopup(`
+        <div class="popup">
+            <h3>${m.title}</h3>
+            <p class="center"><i>${m.hook}</i></p>
+            <p class="center">${m.description}</p>
+        </div>
+    `);
 });
 
 markers.info.marker.on('click', function(e) {
