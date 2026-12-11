@@ -5,7 +5,7 @@
     --parchmentDark: #EAE4D3;
     --slateDeep: #001c4c;
     --brass: #B8860B;
-    --brassLight: #f1e0a9;
+    --brassLight: rgb(238, 226, 188);
     --crimson: #A8201A;
     --crimsonDark: #821712;
 }
