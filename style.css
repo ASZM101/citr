@@ -1,13 +1,3 @@
-/*** TAGS ***/
-
-a, b, body, button, i, input, p, select, textarea {
-    font-family: 'Inter', 'system-ui', sans-serif;
-}
-
-h1, h2, h3, h4, h5, h6 {
-    font-family: 'Lora', 'Georgia', 'Times New Roman', serif;
-}
-
 /*** VARIABLES ***/
 
 :root {
@@ -26,6 +16,10 @@ a {
     text-decoration: none;
     display: inline-block;
     margin: auto;
+}
+
+a, b, body, button, i, input, p, select, textarea {
+    font-family: 'Inter', 'system-ui', sans-serif;
 }
 
 body {
@@ -53,8 +47,17 @@ button:hover {
 }
 
 details {
-    padding: 10px 30px 0px 30px;
+    padding: 0;
+    margin: 0;
 }
+
+details > *:not(summary, div) {
+    padding: 10px 50px 10px 50px;
+}
+
+/* details {
+    padding: 10px 30px 0px 30px;
+} */
 
 h1 {
     font-size: 32px;
@@ -69,9 +72,14 @@ h3 {
     font-size: 20px;
 }
 
+h1, h2, h3, h4, h5, h6 {
+    font-family: 'Lora', 'Georgia', 'Times New Roman', serif;
+}
+
 h4, p, b, i, input, textarea, select, label, button {
     font-size: 16px;
 }
+
 
 header {
     position: fixed;
@@ -132,12 +140,21 @@ small {
 
 summary {
     list-style-position: outside;
-    padding: 0px 0px 10px 20px;
+    padding: 0px 20px;
+    margin: 0px 40px;
 }
 
 summary:hover {
     cursor: pointer;
 }
+
+summary::marker {
+    font-size: 25px;
+}
+
+/* summary {
+    padding: 0px 0px 10px 20px;
+} */
 
 textarea {
     width: calc(100% - 30px);
@@ -245,7 +262,7 @@ div.li img.inline.line-start {
 
 iframe.map {
     height: 500px;
-    margin: 0px auto;
+    margin: 50px auto;
 }
 
 img.inline {
@@ -315,6 +332,13 @@ small img.inline, button.inline img {
     display: block;
     margin: 0 auto;
     padding: 30px 20px;
+}
+
+.dropdown {
+    background: var(--parchmentDark);
+    border: 1px solid var(--parchmentDark);
+    border-radius: 12px;
+    margin: 30px !important;
 }
 
 .fade-in {

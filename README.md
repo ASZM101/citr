@@ -28,6 +28,8 @@ This Holden Caulfield Museum project was created with HTML, CSS, and JavaScript.
 
 I reutilized some code from my previous personal projects to create this website:
 
+- [Personal Website](https://github.com/aszm101/aszm101.github.io): My digital portfolio of projects
+
 - [Katy Aid](https://github.com/katy-aid/katy-aid.github.io): Community resource hub for Katy residents
 
 - [Everythingville](https://github.com/everythingville/everythingville.github.io): Web app with productivity tools in a town-like UI

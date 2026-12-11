@@ -6,7 +6,7 @@ const map = L.map('map', {
     crs: L.CRS.Simple, // REMINDER: CRS.Simple coordinates are in [y,x] format (L.latLng is opposite order from typical coordinates)
     minZoom: 0,
     maxZoom: 1.5,
-    maxBounds: bounds, // Prevents user from navigating outside grass
+    maxBounds: bounds, // Prevents user from navigating outside map
     maxBoundsViscosity: 1.0 // Re-enforces maxBounds
 });
 map.fitBounds(bounds);
@@ -96,39 +96,6 @@ const markers = {
         hook: 'Looking for some fun?',
         description: 'Explore some of the parks and shopping centers to visit'
     }
-    // horse: {
-    //     location: [300, 500],
-    //     icon: L.icon({
-    //         iconUrl: 'assets/img/horse.png',
-    //         iconAnchor: [100, 100],
-    //         popupAnchor: [0, -100]
-    //     }),
-    //     title: 'Central Park Lagoon Ducks',
-    //     hook: 'Looking for some fun?',
-    //     description: 'Explore some of the parks and shopping centers to visit'
-    // }
-    // residences: {
-    //     location: [300, 500],
-    //     icon: L.icon({
-    //         iconUrl: 'assets/img/residences.png',
-    //         iconAnchor: [100, 100],
-    //         popupAnchor: [0, -100]
-    //     }),
-    //     title: 'Residences',
-    //     hook: 'Looking for a place to live?',
-    //     description: 'Check out some of the apartment complexes and neighborhoods in the area'
-    // },
-    // volunteer: {
-    //     location: [300, 700],
-    //     icon: L.icon({
-    //         iconUrl: 'assets/img/volunteer.png',
-    //         iconAnchor: [100, 100],
-    //         popupAnchor: [0, -100]
-    //     }),
-    //     title: 'Volunteer',
-    //     hook: 'Want to help others?',
-    //     description: 'Explore a variety of places where you can volunteer'
-    // }
 };
 
 Object.keys(markers).forEach(mName => {
