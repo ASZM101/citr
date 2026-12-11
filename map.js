@@ -79,8 +79,8 @@ const markers = {
             popupAnchor: [0, -100]
         }),
         title: 'Central Park Lagoon Ducks',
-        hook: 'Looking for medical assistance?',
-        description: 'Find resources for chronic disease support and addiction recovery',
+        hook: "“By any chance, do you happen to know where they go, the ducks, when it gets all frozen over?” (chapter 12).",
+        description: "The frozen lagoon represents Holden's anxiety about winter, change, and what happens to vulnerable things when the environment turns harsh. It is important because Holden repeatedly asks about the ducks, wondering whether they fly south or someone takes them away, even though cab drivers brush him off. This reveals that Holden is really asking how he can survive and find safety when everything around him feels cold and uncertain.",
         marker: null
     },
     horse: {
